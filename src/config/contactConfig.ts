@@ -15,7 +15,7 @@ export type ContactProvider = 'formspree' | 'web3forms';
  *   3. Cambiá CONTACT_PROVIDER a 'web3forms'.
  */
 export const CONTACT_CONFIG = {
-  provider: 'formspree' as ContactProvider,
+  provider: 'web3form' as ContactProvider,
 
   // Pegá aquí tu endpoint de Formspree (ej: 'https://formspree.io/f/tu_id')
   formspreeEndpoint:
