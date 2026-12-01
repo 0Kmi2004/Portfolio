@@ -25,7 +25,7 @@ export const CONTACT_CONFIG = {
   // O pegá aquí tu Access Key de Web3Forms si usás provider: 'web3forms'
   web3formsAccessKey:
     (import.meta.env.VITE_WEB3FORMS_ACCESS_KEY as string | undefined)?.trim() ||
-    'TU_WEB3FORMS_ACCESS_KEY',
+    '835d4a06-4304-4030-9ad5-6a3dc0cd49df',
 
   web3formsEndpoint: 'https://api.web3forms.com/submit',
 };
